@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: center/cover no-repeat url('../images/bg.jpg');
+    background-color: #000;
+}
+
+.container {
+    width: 100%;
+    padding: 20px;
+}
+
+.hero__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.heading {
+    width: 100%;
+}
+
+.title {
+    margin: 35px auto 0 auto;
+    max-width: 596px;
+    font-family: "Inter Tight", sans-serif;
+    font-size: 30px;
+    color: #88D6E4;
+    text-align: center;
+    line-height: 1.1;
+    font-weight: 600;
+}
+
+.cards__grid {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 50px;
+}
+
+.card, .card-pressed {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.card__hover {
+    display: none;
+    position: absolute;
+    width: calc(100% - 36px);
+    height: calc(100% - 36px);
+}
+
+.card:hover .card__img {
+    display: none;
+}
+
+.card:hover .card__hover {
+    display: block;
+}
+
+#electricity:hover .card__bg {
+    background: center/cover no-repeat url('../images/hover/electricity_hover.svg');
+}
+
+#velcro:hover .card__bg {
+    background: center/cover no-repeat url('../images/hover/velcro_hover.svg');
+}
+
+#xray-card {
+    grid-column: 1 / 4;
+}
+
+#xray-card .card__bg, #xray-card .card-pressed__bg {
+    height: 1667px;
+}
+
+
+.card__bg {
+    width: 100%;
+    height: 350px;
+    background-color: #181818;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #88D6E4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-pressed__bg {
+    padding: 18px;
+    width: 100%;
+    height: 350px;
+    background-color: #181818;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #ED1F24;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-pressed__img {
+    width: calc(100% - 36px);
+    height: calc(100% - 36px);
+}
+
+.card-pressed__text {
+    max-width: 364px;
+    font-family: "Inter Tight", sans-serif;
+    font-size: 14px;
+    color: #ED1F24;
+    text-align: center;
+    line-height: 1.2;
+    font-weight: 500;
+}
+
+.card__title {
+    height: 37px;
+}
+
+.brand {
+    margin-top: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contacts {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.contacts__text {
+    font-family: "Inter Tight", sans-serif;
+    font-size: 30px;
+    color: #88D6E4;
+    line-height: 100%;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+
+
+
+
+
+
+
+
+.cards__toggle {
+    display: none;
+}
+
+/* по умолчанию показываем обычную */
+.card-pressed {
+    display: none;
+}
+
+/* hover-подмена картинки внутри обычной карточки */
+.card__bg {
+    position: relative;
+}
+
+/* клик: меняем карточки местами */
+.cards__toggle:checked+.card {
+    display: none;
+}
+
+.cards__toggle:checked+.card+.card-pressed {
+    display: flex;
+}
+
+
+
+
+
+
+
+
+
+.card-pressed .card-pressed__img,
+.card-pressed .card-pressed__text {
+    animation: reveal 750ms ease-out;
+}
+
+@keyframes reveal {
+    from {
+        clip-path: inset(100% 0 0 0);
+    }
+
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}

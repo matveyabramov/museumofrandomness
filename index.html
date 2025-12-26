@@ -8,8 +8,206 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    
+    <section class="hero">
+        <div class="container">
+            <div class="hero__wrapper">
+                <img src="./images/headings/heading.png" alt="СЛУЧАЙНЫЕ ИЗОБРЕТЕНИЯ" class="heading">
+                <h1 class="title">Не каждое изобретение было задумано. <br>Но каждое стало важным.</h1>
+            </div>
+        </div>
+    </section>
+    <section class="cards">
+        <div class="container">
+            <div class="cards__grid">
+                <div class="cards__wrap">
+                    <input class="cards__toggle" type="checkbox" id="chip">
+                
+                    <!-- обычная карточка (кликабельная) -->
+                    <label class="card" for="chip">
+                        <div class="card__bg">
+                            <img src="./images/wireframes/chip_wireframe.svg" alt="Chip wireframe" class="card__img">
+                            <img src="./images/hover/chip_hover.svg" alt="" class="card__hover" aria-hidden="true">
+                        </div>
+                        <img src="./images/headings/chip.png" alt="Микрочип" class="card__title">
+                    </label>
+                
+                    <!-- pressed-состояние (тоже кликабельное, чтобы закрывать обратно) -->
+                    <label class="card-pressed" for="chip">
+                        <div class="card-pressed__bg">
+                            <img src="./images/pressed/chip_pressed.png" alt="" class="card-pressed__img" aria-hidden="true">
+                            <div class="card-pressed__text">
+                                Микрочип появился, когда инженер Джек Килби понял: вместо того чтобы паять тысячи отдельных деталей и
+                                проводов, можно
+                                сделать транзисторы и соединения прямо на одном кристалле
+                            </div>
+                        </div>
+                        <img src="./images/headings_pressed/chip-heading_pressed.png" alt="Микрочип" class="card__title">
+                    </label>
+                </div>
+                <div class="cards__wrap">
+                    <input class="cards__toggle" type="checkbox" id="electricity">
+                
+                    <!-- обычная карточка (кликабельная) -->
+                    <label class="card" for="electricity">
+                        <div class="card__bg">
+                            <img src="./images/wireframes/electricity_wireframe.svg" alt="Electricity wireframe" class="card__img">
+                            <img src="./images/hover/electricity_hover.svg" alt="Electricity hover" class="card__hover" aria-hidden="true">
+                        </div>
+                        <img src="./images/headings/electricity.png" alt="Электричество" class="card__title">
+                    </label>
+                
+                    <!-- pressed-состояние (тоже кликабельное, чтобы закрывать обратно) -->
+                    <label class="card-pressed" for="electricity">
+                        <div class="card-pressed__bg">
+                            <img src="./images/pressed/electricity_pressed.png" alt="" class="card-pressed__img" aria-hidden="true">
+                            <div class="card-pressed__text">
+                                Во время экспериментов с магнитами и катушками Никола Тесла заметил: при вращении магнита или катушки в проводнике сам
+                                по себе возникает ток, который постоянно меняет направление.
+                            </div>
+                        </div>
+                        <img src="./images/headings_pressed/electricity-heading_pressed.png" alt="Электричество" class="card__title">
+                    </label>
+                </div>
+                <div class="cards__wrap">
+                    <input class="cards__toggle" type="checkbox" id="microwave">
+                
+                    <!-- обычная карточка (кликабельная) -->
+                    <label class="card" for="microwave">
+                        <div class="card__bg">
+                            <img src="./images/wireframes/microwave_wireframe.svg" alt="Microwave wireframe" class="card__img">
+                            <img src="./images/hover/microwave_hover.svg" alt="Microwave hover" class="card__hover"
+                                aria-hidden="true">
+                        </div>
+                        <img src="./images/headings/microwave.png" alt="Микроволновка" class="card__title">
+                    </label>
+                
+                    <!-- pressed-состояние (тоже кликабельное, чтобы закрывать обратно) -->
+                    <label class="card-pressed" for="microwave">
+                        <div class="card-pressed__bg">
+                            <img src="./images/pressed/microwave_pressed.png" alt="" class="card-pressed__img" aria-hidden="true">
+                            <div class="card-pressed__text">
+                                Перси Спенсер заметил, что рядом с работающим радарным устройством у него в кармане расплавилась шоколадка. Он понял,
+                                что микроволны могут быстро нагревать пищу
+                            </div>
+                        </div>
+                        <img src="./images/headings_pressed/microwave-heading_pressed.png" alt="Микроволновка" class="card__title">
+                    </label>
+                </div>
+                <div class="cards__wrap" id="xray-card">
+                    <input class="cards__toggle" type="checkbox" id="xray">
+                
+                    <!-- обычная карточка (кликабельная) -->
+                    <label class="card" for="xray">
+                        <div class="card__bg">
+                            <img src="./images/wireframes/xray_wireframe.svg" alt="Xray wireframe" class="card__img">
+                            <img src="./images/hover/xray_hover.svg" alt="Xray hover" class="card__hover" aria-hidden="true">
+                        </div>
+                        <img src="./images/headings/xray.png" alt="Рентген" class="card__title">
+                    </label>
+                
+                    <!-- pressed-состояние (тоже кликабельное, чтобы закрывать обратно) -->
+                    <label class="card-pressed" for="xray">
+                        <div class="card-pressed__bg">
+                            <img src="./images/pressed/xray_pressed.png" alt="Xray pressed" class="card-pressed__img" aria-hidden="true">
+                            <div class="card-pressed__text">
+                                Вильгельм Рентген случайно заметил, что рядом светится экран, хотя катодная трубка была закрыта. <br> Он понял, что есть
+                                невидимое излучение, и сделал <br> первый снимок
+                            </div>
+                        </div>
+                        <img src="./images/headings_pressed/xray-heading_pressed.png" alt="Рентген" class="card__title">
+                    </label>
+                </div>
+                <div class="cards__wrap">
+                    <input class="cards__toggle" type="checkbox" id="penicillin">
+                
+                    <!-- обычная карточка (кликабельная) -->
+                    <label class="card" for="penicillin">
+                        <div class="card__bg">
+                            <img src="./images/wireframes/penicillin_wireframe.svg" alt="Penicillin wireframe" class="card__img">
+                            <img src="./images/hover/penicillin_hover.svg" alt="Penicillin hover" class="card__hover" aria-hidden="true">
+                        </div>
+                        <img src="./images/headings/penicillin.png" alt="Пенициллин" class="card__title">
+                    </label>
+                
+                    <!-- pressed-состояние (тоже кликабельное, чтобы закрывать обратно) -->
+                    <label class="card-pressed" for="penicillin">
+                        <div class="card-pressed__bg">
+                            <img src="./images/pressed/penicillin_pressed.png" alt="" class="card-pressed__img" aria-hidden="true">
+                            <div class="card-pressed__text">
+                                Александр Флеминг заметил, что в чашку с бактериями попала плесень, и вокруг неё бактерии перестали расти. Он понял, что
+                                плесень выделяет вещество, убивающее микробы
+                            </div>
+                        </div>
+                        <img src="./images/headings_pressed/penicillin-heading_pressed.png" alt="Пенициллин" class="card__title">
+                    </label>
+                </div>
+                <div class="cards__wrap">
+                    <input class="cards__toggle" type="checkbox" id="glue">
+                
+                    <!-- обычная карточка (кликабельная) -->
+                    <label class="card" for="glue">
+                        <div class="card__bg">
+                            <img src="./images/wireframes/glue_wireframe.svg" alt="Glue wireframe" class="card__img">
+                            <img src="./images/hover/glue_hover.svg" alt="Glue hover" class="card__hover"
+                                aria-hidden="true">
+                        </div>
+                        <img src="./images/headings/glue.png" alt="Клей" class="card__title">
+                    </label>
+                
+                    <!-- pressed-состояние (тоже кликабельное, чтобы закрывать обратно) -->
+                    <label class="card-pressed" for="glue">
+                        <div class="card-pressed__bg">
+                            <img src="./images/pressed/glue_pressed.png" alt="Glue pressed" class="card-pressed__img" aria-hidden="true">
+                            <div class="card-pressed__text">
+                                Химик Гарри Кувер искал прозрачный пластик, синтезировал цианоакрилат — и оказалось, что он мгновенно всё склеивает.
+                                Материал сначала забраковали, а позже поняли, что это идеальный клей
+                            </div>
+                        </div>
+                        <img src="./images/headings_pressed/glue-heading_pressed.png" alt="Клей" class="card__title">
+                    </label>
+                </div>
+                <div class="cards__wrap">
+                    <input class="cards__toggle" type="checkbox" id="velcro">
+                
+                    <!-- обычная карточка (кликабельная) -->
+                    <label class="card" for="velcro">
+                        <div class="card__bg">
+                            <img src="./images/wireframes/velcro_wireframe.svg" alt="Velcro wireframe" class="card__img">
+                            <img src="./images/hover/velcro_hover.svg" alt="Velcro hover" class="card__hover" aria-hidden="true">
+                        </div>
+                        <img src="./images/headings/velcro.png" alt="Липучка" class="card__title">
+                    </label>
+                
+                    <!-- pressed-состояние (тоже кликабельное, чтобы закрывать обратно) -->
+                    <label class="card-pressed" for="velcro">
+                        <div class="card-pressed__bg">
+                            <img src="./images/pressed/velcro_pressed.png" alt="Velcro pressed" class="card-pressed__img"
+                                aria-hidden="true">
+                            <div class="card-pressed__text">
+                                Инженер Жорж де Местраль после прогулки снял с одежды и собаки репейники, рассмотрел их под микроскопом и увидел крючки,
+                                которые цепляются за петли ткани. Он повторил этот принцип
+                            </div>
+                        </div>
+                        <img src="./images/headings_pressed/velcro-heading_pressed.png" alt="Липучка" class="card__title">
+                    </label>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="footer">
+        <div class="container">
+            <div class="brand">
+                <img src="./images/logo.svg" alt="logo" class="logo">
+                <div class="title">Цифровая коллекция непреднамеренных находок, ошибок и открытий</div>
+            </div>
+            <div class="contacts">
+                <div class="contacts__text">Матвей Абрамов</div>
+                <div class="contacts__text">БП25ДЗ11</div>
+            </div>
+        </div>
+    </section>
 </body>
 </html>
