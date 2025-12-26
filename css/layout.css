@@ -60,6 +60,14 @@ body {
     display: none;
 }
 
+.card__img {
+    max-width: 364px;
+}
+
+#glue-card .card__img {
+    max-width: 165px;
+}
+
 .card:hover .card__hover {
     display: block;
 }
@@ -74,6 +82,17 @@ body {
 
 #xray-card {
     grid-column: 1 / 4;
+}
+
+#xray-card .card__img {
+    max-width: 1204px;
+}
+
+#xray-card .card-pressed__img {
+    max-width: 1045px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
 }
 
 #xray-card .card__bg, #xray-card .card-pressed__bg {
@@ -105,11 +124,15 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
+    position: relative;
+}
+
+#xray-card .card-pressed__bg {
+    flex-direction: column-reverse;
 }
 
 .card-pressed__img {
-    width: calc(100% - 36px);
-    height: calc(100% - 36px);
+    max-width: 318px;
 }
 
 .card-pressed__text {
@@ -148,13 +171,9 @@ body {
     text-transform: uppercase;
 }
 
-
-
-
-
-
-
-
+.mobile-only {
+    display: none;
+}
 
 .cards__toggle {
     display: none;
@@ -178,14 +197,6 @@ body {
 .cards__toggle:checked+.card+.card-pressed {
     display: flex;
 }
-
-
-
-
-
-
-
-
 
 .card-pressed .card-pressed__img,
 .card-pressed .card-pressed__text {

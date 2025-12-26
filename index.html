@@ -14,7 +14,11 @@
     <section class="hero">
         <div class="container">
             <div class="hero__wrapper">
-                <img src="./images/headings/heading.png" alt="СЛУЧАЙНЫЕ ИЗОБРЕТЕНИЯ" class="heading">
+                <img src="./images/headings/heading.png" alt="СЛУЧАЙНЫЕ ИЗОБРЕТЕНИЯ" class="heading heading-desktop">
+                <div class="heading-mobile mobile-only">
+                    <img src="./images/heading_mobile/part-1.png" alt="СЛУЧАЙНЫЕ" class="heading-mobile__item">
+                    <img src="./images/heading_mobile/part-2.png" alt="ИЗОБРЕТЕНИЯ" class="heading-mobile__item">
+                </div>
                 <h1 class="title">Не каждое изобретение было задумано. <br>Но каждое стало важным.</h1>
             </div>
         </div>
@@ -71,7 +75,7 @@
                         <img src="./images/headings_pressed/electricity-heading_pressed.png" alt="Электричество" class="card__title">
                     </label>
                 </div>
-                <div class="cards__wrap">
+                <div class="cards__wrap card-tablet-wide">
                     <input class="cards__toggle" type="checkbox" id="microwave">
                 
                     <!-- обычная карточка (кликабельная) -->
@@ -90,7 +94,7 @@
                             <img src="./images/pressed/microwave_pressed.png" alt="" class="card-pressed__img" aria-hidden="true">
                             <div class="card-pressed__text">
                                 Перси Спенсер заметил, что рядом с работающим радарным устройством у него в кармане расплавилась шоколадка. Он понял,
-                                что микроволны могут быстро нагревать пищу
+                                что микроволны могут быстро <br class="mobile-only"> нагревать пищу
                             </div>
                         </div>
                         <img src="./images/headings_pressed/microwave-heading_pressed.png" alt="Микроволновка" class="card__title">
@@ -99,7 +103,6 @@
                 <div class="cards__wrap" id="xray-card">
                     <input class="cards__toggle" type="checkbox" id="xray">
                 
-                    <!-- обычная карточка (кликабельная) -->
                     <label class="card" for="xray">
                         <div class="card__bg">
                             <img src="./images/wireframes/xray_wireframe.svg" alt="Xray wireframe" class="card__img">
@@ -108,7 +111,6 @@
                         <img src="./images/headings/xray.png" alt="Рентген" class="card__title">
                     </label>
                 
-                    <!-- pressed-состояние (тоже кликабельное, чтобы закрывать обратно) -->
                     <label class="card-pressed" for="xray">
                         <div class="card-pressed__bg">
                             <img src="./images/pressed/xray_pressed.png" alt="Xray pressed" class="card-pressed__img" aria-hidden="true">
@@ -120,7 +122,7 @@
                         <img src="./images/headings_pressed/xray-heading_pressed.png" alt="Рентген" class="card__title">
                     </label>
                 </div>
-                <div class="cards__wrap">
+                <div class="cards__wrap card-tablet-wide">
                     <input class="cards__toggle" type="checkbox" id="penicillin">
                 
                     <!-- обычная карточка (кликабельная) -->
@@ -144,7 +146,7 @@
                         <img src="./images/headings_pressed/penicillin-heading_pressed.png" alt="Пенициллин" class="card__title">
                     </label>
                 </div>
-                <div class="cards__wrap">
+                <div class="cards__wrap" id="glue-card">
                     <input class="cards__toggle" type="checkbox" id="glue">
                 
                     <!-- обычная карточка (кликабельная) -->

@@ -1,0 +1,159 @@
+@media (max-width: 1279px) {
+    .cards__grid {
+        grid-template-columns: 1fr 1fr;
+        margin-top: 20px;
+    }
+
+    .card-tablet-wide, #xray-card {
+        grid-column: 1 / -1;
+    }
+
+    .card__img {
+        max-width: 318px;
+    }
+
+    .card-tablet-wide .card__img {
+        max-width: 364px;
+    }
+
+    #xray-card .card__bg, #xray-card .card-pressed__bg {
+        height: 979px;
+    }
+
+    #xray-card .card__img {
+        max-width: 692px;
+    }
+
+    .card, .card-pressed {
+        gap: 15px;
+    }
+
+    #xray-card .card-pressed__img {
+        max-width: 630px;
+    }
+
+    .title {
+        font-size: 20px;
+        margin-top: 30px;
+        max-width: 400px;
+    }
+
+    .brand {
+        margin-top: 100px;
+    }
+
+    .contacts {
+        margin-top: 75px;
+    }
+
+    .contacts__text {
+        font-size: 20px;
+    }
+
+    .logo {
+        width: 130px;
+    }
+}
+
+@media (max-width: 767px) {
+    .cards__grid {
+        grid-template-columns: 1fr;
+        margin-top: 0;
+    }
+
+    .card__img, .card-tablet-wide .card__img {
+        max-width: 244px;
+    }
+
+    .card-pressed__img {
+        max-width: 200px;
+    }
+    
+    .card__bg, .card-pressed__bg {
+        height: 280px;
+        padding: 16px;
+    }
+
+    .title {
+        font-size: 16px;
+        max-width: 280px;
+    }
+
+    .title br {
+        display: none;
+    }
+
+    h1.title {
+        margin-top: 20px;
+    }
+
+    .card,
+    .card-pressed {
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    .card__title {
+        height: 30px;
+    }
+
+    .cards__grid {
+        gap: 24px;
+    }
+
+    #glue-card .card__img {
+        max-width: 130px;
+    }
+
+    #xray-card .card__bg,
+    #xray-card .card-pressed__bg {
+        height: 454px;
+    }
+
+    #xray-card .card-pressed__bg {
+        flex-direction: column;
+    }
+
+    #xray-card .card__img {
+        max-width: 244px;
+    }
+
+    #xray-card .card-pressed__img {
+        max-width: 246px;
+        position: static;
+        transform: none;
+    }
+
+    .brand {
+        margin-top: 75px;
+    }
+
+    .contacts {
+        margin-top: 50px;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .contacts__text {
+        font-size: 16px;
+    }
+
+    .mobile-only {
+        display: block;
+    }
+    
+    .heading-desktop {
+        display: none;
+    }
+
+    .heading-mobile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .heading-mobile__item {
+        height: 45px;
+    }
+}
