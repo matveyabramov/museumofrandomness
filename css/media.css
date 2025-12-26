@@ -158,6 +158,6 @@
     }
 
     .card__hover {
-        display: none;
+        opacity: 0;
     }
 }
