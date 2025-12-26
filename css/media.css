@@ -160,4 +160,16 @@
     .card__hover {
         opacity: 0;
     }
+
+    .card:hover .card__hover {
+        display: none;
+    }
+
+    #electricity:hover .card__bg {
+        background: none;
+    }
+
+    #velcro:hover .card__bg {
+        background: none;
+    }
 }
